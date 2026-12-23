@@ -70,6 +70,7 @@ Find **secure MCP servers** for your agentic AI applications with confidence. Mo
 
 | Server | Version | Security Status | Description |
 |--------|---------|----------------|-------------|
+| [MartLLM MCP Server](https://github.com/AL-Global-Org/martllm) | 0.2.1 | ⏳ Awaiting Scan | Hosted market of image, video, music and speech models over MCP with OAuth 2.1 or Bearer keys; each call can be quoted first for a cost ceiling |
 | [Anthropic Computer Use](https://github.com/anthropics/anthropic-computer-use) | 0.1.0 | ⏳ Awaiting Scan | Desktop automation with screen capture and input control |
 
 ---
